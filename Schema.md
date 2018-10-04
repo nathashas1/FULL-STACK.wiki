@@ -1,10 +1,11 @@
 ## `users`
-column name     | data type | details
-----------------|-----------|-----------------------
+column name       | data type | details
+------------------|-----------|-----------------------
 `id `             | integer   | not null, primary key
 `username  `      | string    | not null, indexed, unique
 `password_digest` | string    | not null
-`session_token`   | string    | not null, indexed, unique
+`session_token`   | string    | not null
+`email`           | string    | not null
 
 --- 
 
@@ -29,7 +30,7 @@ column name         | data type | details
 `availability`      | string    | not null
 `hourly_rate`       | integer   | not null
 `location`          | string    | not null
-
+`about_me`          | string    | not null
 --- 
 
 
@@ -44,4 +45,12 @@ column name     | data type | details
 `vehicle`       | string    | not null
 --- 
 
+## `review`
+column name     | data type | details
+----------------|-----------|-----------------------
+`id`            | integer   | not null, primary key
+`user_id`       | integer   | not null
+`review `       | string    | not null
+`date`          | date      | not null
 
+--- 
