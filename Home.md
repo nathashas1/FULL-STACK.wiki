@@ -1,3 +1,3 @@
 [Schema](Schema) 
 
-[Routes](Front End Routes) 
+[Routes](FrontEndRoutes) 
