@@ -1,15 +1,25 @@
-Front end routes - localhost 3000/Ask Rabbit/new
-Index page : /
-New Task page: /task/new
-Pick a tasker: /task/taskers
-Task assign page: /task/confirm
-All tasks page: /task/alltasks
+* Root
+   * App
+      * NavBar
+       * (main component goes here)
+       * Footer
+The following routes, defined in App, will render components between NavBar and Footer.
+* /
+   * Splash
+* /login
+   * SessionForm
+* /signup
+   * SessionForm
+* /feed
+   * TaskIndex
+      * TaskIndexItem
+* /taskers/:userId
+   * ProfileComponent
 
+* /tasks/new
+   * TaskForm
+* /tasks/:taskId
+   * TaskShow
+* /tasks/:taskId/edit
+   * TaskForm
 
-Back end routes - 
-
-Index page : /tasks
-New Task page: /tasks/new
-Task assign page: /task
-Pick a tasker: /taskers
-All tasks page: /assigntasks
