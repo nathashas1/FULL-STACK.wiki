@@ -13,4 +13,4 @@ AskRabbit, a TaskRabbit, is an application that allows users find taskers to do 
 ## 4. Dashboard and Profile (04/18/2018, 3 days)
 * Users have a private dashboard of their tasks.
 
-## 5. Product3on README (04/19/2018, 0.5 days)
+## 5. Production README (04/19/2018, 0.5 days)
