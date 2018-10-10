@@ -1,12 +1,11 @@
+[Task Rabbit](Home) 
 
-Task Rabbit
+ * [Schema](Schema) 
 
-* [Schema](Schema) 
+ * [Front End Routes](FrontEndRoutes) 
 
-* [Front End Routes](FrontEndRoutes) 
+ * [Back End Routes](BackEndRoutes) 
 
-* [Back End Routes](BackEndRoutes) 
-
-* [SampleState](SampleState)
+ * [SampleState](SampleState)
  
-* [MVP List](mvplist) 
+ * [MVP List](mvplist) 
