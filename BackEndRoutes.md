@@ -4,14 +4,15 @@
 ## **API Endpoints**
 
 ### **` users`**
-
-  * ` GET /api/users - returns the user information of taskers`
-
   * `POST /api/users - sign up`
 
 ### `session`
  * `POST /api/session - log in`
  * `DELETE /api/session - log out`
+
+### **` taskers`**
+  * ` GET /api/taskers - returns the information of taskers`
+  * ` GET /api/taskers/:id - returns the account information of taskers`
 
 ### `tasks`
  * `GET /api/tasks - returns relevant tasks (filtered by data/params)`
