@@ -1,4 +1,6 @@
-# erwfew
+Welcome to the task rabbit wiki!
+
+# Task Rabbit Design Documents
 
 [Task Rabbit](Home) 
 
