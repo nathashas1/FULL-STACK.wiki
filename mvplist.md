@@ -7,9 +7,11 @@ AskRabbit, a TaskRabbit, is an application that allows users find taskers to do 
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (creating task)
 ## 3. Tasks (10/15/2018, 4 days)
-* Logged in users can create tasks
+* Choose a task
 * Users can view a list taskers
-* Logged in users can edit existing tasks
+* Provide task details
+* Select tasker & confirm
+* Get assigned a tasker
 ## 4. Dashboard and Profile (04/18/2018, 3 days)
 * Users have a private dashboard of their tasks.
 
