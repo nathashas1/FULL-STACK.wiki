@@ -2,7 +2,7 @@ Welcome to the task rabbit wiki!
 
 # Task Rabbit Design Documents
 
-[Task Rabbit](https://dashboard.heroku.com/apps/ask-rabbit) 
+[Task Rabbit](https://ask-rabbit.herokuapp.com/) 
 
  * [Schema](Schema) 
 
